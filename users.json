@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password": "admin123",
+      "email": "admin@example.com",
+      "role": "admin",
+      "api_key": "api-key-12345-admin",
+      "created_at": "2024-01-01T00:00:00Z"
+    },
+    {
+      "id": 2,
+      "username": "john_doe",
+      "password": "password123",
+      "email": "john@example.com",
+      "role": "user",
+      "api_key": "api-key-67890-john",
+      "created_at": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": 3,
+      "username": "jane_smith",
+      "password": "qwerty",
+      "email": "jane@example.com",
+      "role": "user",
+      "api_key": "api-key-abcde-jane",
+      "created_at": "2024-02-01T14:20:00Z"
+    },
+    {
+      "id": 4,
+      "username": "test_user",
+      "password": "test",
+      "email": "test@example.com",
+      "role": "user",
+      "api_key": "api-key-fghij-test",
+      "created_at": "2024-02-10T09:45:00Z"
+    },
+    {
+      "id": 5,
+      "username": "developer",
+      "password": "dev123",
+      "email": "dev@example.com",
+      "role": "developer",
+      "api_key": "api-key-klmno-dev",
+      "created_at": "2024-03-01T16:00:00Z"
+    }
+  ],
+  "settings": {
+    "app_name": "Vulnerable Python App",
+    "version": "1.0.0",
+    "debug_mode": true,
+    "secret_token": "super-secret-token-xyz123",
+    "database_password": "db_pass_123"
+  }
+}
